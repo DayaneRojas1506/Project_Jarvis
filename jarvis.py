@@ -31,8 +31,8 @@ THRESHOLD      = 0.20     # RMS mínimo para contar como aplauso  ← ajusta si 
 COOLDOWN       = 0.1    # segundos de pausa mínima entre aplausos
 DOUBLE_WINDOW  = 2.0     # ventana de tiempo para el segundo aplauso
 
-YOUTUBE_URL    = "https://www.youtube.com/watch?v=hEIexwwiKKU"
-MENSAJE        = "Bienvenido a casa, señor Tatay."
+YOUTUBE_URL    = "https://www.youtube.com/watch?v=ClJadGnMrnY&list=RDClJadGnMrnY&start_radio=1"
+MENSAJE        = "Bienvenido a casa, Señorita Rojas"
 NEW_PROJECT    = os.path.expanduser("~/Desktop/nuevo_proyecto")
 
 # ──────────────────────────────────────────────────────────────────────────────
